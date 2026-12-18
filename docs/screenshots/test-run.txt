@@ -1,0 +1,21 @@
+Seeded 15 hotels, 45 room types, 100 bookings.
+Logins: admin / admin12345 (administrator), demo / demo12345 (traveller)
+
+Running 14 tests using 1 worker
+
+  ok  1 tests\01-browse.spec.ts:4:1 › home page shows search, destinations and top hotels (8.1s)
+  ok  2 tests\01-browse.spec.ts:13:1 › search by destination shows results on a map (5.9s)
+  ok  3 tests\01-browse.spec.ts:26:1 › all destinations on the world map with filters (6.4s)
+  ok  4 tests\01-browse.spec.ts:37:1 › hotel detail shows rooms, availability and location (5.6s)
+  ok  5 tests\02-booking.spec.ts:4:1 › guest must sign in before reserving (5.5s)
+  ok  6 tests\02-booking.spec.ts:12:1 › traveller books a room, a declined card is handled, then pays (18.1s)
+  ok  7 tests\02-booking.spec.ts:45:1 › traveller can cancel an upcoming booking (6.9s)
+  ok  8 tests\02-booking.spec.ts:57:1 › new visitor can create an account (5.6s)
+  ok  9 tests\03-planner.spec.ts:4:1 › trip planner chat drafts an itinerary and recommends hotels (11.8s)
+  ok 10 tests\04-admin.spec.ts:4:1 › non-admin users cannot open the dashboard (3.3s)
+  ok 11 tests\04-admin.spec.ts:10:1 › admin sees KPIs, revenue chart and recent bookings (5.4s)
+  ok 12 tests\04-admin.spec.ts:20:1 › admin manages bookings: search, filter and change status (6.6s)
+  ok 13 tests\04-admin.spec.ts:36:1 › admin adds a hotel with a room type and it appears in search (5.9s)
+  ok 14 tests\05-mobile.spec.ts:6:1 › site is usable on a phone (22.8s)
+
+  14 passed (2.2m)

@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/db.sqlite3
+backend/staticfiles/
+
+# Node / Next
+node_modules/
+frontend/.next/
+frontend/.next-*/
+frontend/next-env.d.ts
+
+# Playwright
+e2e/test-results/
+e2e/playwright-report/
+
+# Env
+.env
+.env.local
+*.local
