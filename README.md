@@ -14,7 +14,7 @@ A full-stack hotel booking site built with **Next.js** (frontend) and **Django**
 |---|---|
 | ![Admin](docs/screenshots/14-admin-overview.png) | ![Planner](docs/screenshots/13-planner-conversation.png) |
 
-📘 **[User manual](docs/USER_MANUAL.md)** · 🖼️ **[All screenshots](docs/screenshots/)**
+📘 **[User manual](docs/USER_MANUAL.md)** ([Word version](docs/StayScape_User_Manual.docx)) · 🖼️ **[All screenshots](docs/screenshots/)**
 
 ---
 
